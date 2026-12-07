@@ -1,0 +1,6 @@
+{
+  "name": "ArqSketch 3D — Modelagem Arquitetônica",
+  "description": "Aplicativo desktop instalável para criar e editar modelos 3D arquitetônicos no estilo SketchUp com ferramentas intuitivas de desenho, extrusão, materiais PBR e exportação OBJ/GLTF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

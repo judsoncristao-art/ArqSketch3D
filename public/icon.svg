@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0f172a"/>
+  <!-- Architectural Isometric Building / SketchUp-inspired Cube -->
+  <g transform="translate(256 264)">
+    <!-- Top roof face -->
+    <polygon points="0,-148 134,-74 0,0 -134,-74" fill="#38bdf8"/>
+    <!-- Left shaded wall -->
+    <polygon points="-134,-74 0,0 0,148 -134,74" fill="#0284c7"/>
+    <!-- Right warm lit wall -->
+    <polygon points="134,-74 0,0 0,148 134,74" fill="#e2e8f0"/>
+    <!-- Architectural extrusion accent -->
+    <polygon points="0,-148 64,-113 64,-52 0,-17" fill="#bae6fd" opacity="0.55"/>
+    <!-- Crisp CAD draft lines -->
+    <polyline points="-134,-74 0,-148 134,-74 134,74 0,148 -134,74 -134,-74" fill="none" stroke="#ffffff" stroke-width="10" stroke-linejoin="round"/>
+    <polyline points="-134,-74 0,0 134,-74" fill="none" stroke="#ffffff" stroke-width="10" stroke-linejoin="round"/>
+    <line x1="0" y1="0" x2="0" y2="148" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+    <!-- Push/Pull arrow cue -->
+    <path d="M0,-88 L0,-182 M-22,-160 L0,-184 L22,-160" fill="none" stroke="#fbbf24" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
